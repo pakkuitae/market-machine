@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-11-27T13:23:13.749577+09:00",
-    "date_str": "2026.11.27",
-    "weekday": "FRI"
+    "updated_at": "2026-11-30T12:36:34.709656+09:00",
+    "date_str": "2026.11.30",
+    "weekday": "MON"
   },
   "sp500": {
     "price": NaN,
@@ -23,22 +23,22 @@
     "chg_pct": NaN
   },
   "kospi": {
-    "price": 4885.3101,
-    "prev": 4711.21,
-    "chg": 174.1001,
-    "chg_pct": 3.7
+    "price": 5134.5601,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "kosdaq": {
-    "price": 697.41,
-    "prev": 655.71,
-    "chg": 41.7,
-    "chg_pct": 6.36
+    "price": 732.69,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "nikkei": {
-    "price": 58495.9609,
-    "prev": 57499.1602,
-    "chg": 996.8008,
-    "chg_pct": 1.73
+    "price": 59465.2891,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "topix": {
     "price": NaN,
@@ -48,67 +48,67 @@
   },
   "vix": {
     "price": NaN,
-    "prev": 26.8,
+    "prev": NaN,
     "chg": NaN,
     "chg_pct": NaN
   },
   "usdkrw": {
-    "price": 1340.71,
-    "prev": 1342.97,
-    "chg": -2.26,
-    "chg_pct": -0.17
+    "price": 1333.08,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "usdjpy": {
-    "price": 159.217,
-    "prev": 159.215,
-    "chg": 0.002,
-    "chg_pct": 0.0
+    "price": 159.537,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "eurusd": {
-    "price": 1.0978,
-    "prev": 1.097,
-    "chg": 0.0008,
-    "chg_pct": 0.07
+    "price": 1.0918,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "dxy": {
     "price": NaN,
-    "prev": 103.728,
+    "prev": 104.189,
     "chg": NaN,
     "chg_pct": NaN
   },
   "gold": {
     "price": NaN,
-    "prev": 3656.8999,
+    "prev": 3698.1001,
     "chg": NaN,
     "chg_pct": NaN
   },
   "wti": {
     "price": NaN,
-    "prev": 85.72,
+    "prev": 83.81,
     "chg": NaN,
     "chg_pct": NaN
   },
   "brent": {
     "price": NaN,
-    "prev": 92.23,
+    "prev": 91.5,
     "chg": NaN,
     "chg_pct": NaN
   },
   "copper": {
     "price": NaN,
-    "prev": 5.635,
+    "prev": 5.6165,
     "chg": NaN,
     "chg_pct": NaN
   },
   "natgas": {
     "price": NaN,
-    "prev": 3.604,
+    "prev": 3.444,
     "chg": NaN,
     "chg_pct": NaN
   },
   "aluminum": {
     "price": NaN,
-    "prev": 2813.0,
+    "prev": 2772.25,
     "chg": NaN,
     "chg_pct": NaN
   },
@@ -119,70 +119,70 @@
     "chg_pct": NaN
   },
   "kr_samsung": {
-    "price": 178600.0,
-    "prev": 171300.0,
-    "chg": 7300.0,
-    "chg_pct": 4.26
+    "price": 187100.0,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "kr_skhynix": {
-    "price": 1100000.0,
-    "prev": 1033000.0,
-    "chg": 67000.0,
-    "chg_pct": 6.49
+    "price": 1205000.0,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "kr_hyundai": {
-    "price": 268000.0,
-    "prev": 256500.0,
-    "chg": 11500.0,
-    "chg_pct": 4.48
+    "price": 278000.0,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "kr_hanwha": {
-    "price": 658000.0,
-    "prev": 627000.0,
-    "chg": 31000.0,
-    "chg_pct": 4.94
+    "price": 678000.0,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "kr_lgenergy": {
-    "price": NaN,
+    "price": 319000.0,
     "prev": NaN,
     "chg": NaN,
     "chg_pct": NaN
   },
   "kr_kakao": {
-    "price": 31050.0,
-    "prev": 30200.0,
-    "chg": 850.0,
-    "chg_pct": 2.81
+    "price": 31000.0,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "kr_naver": {
-    "price": 163300.0,
-    "prev": 160200.0,
-    "chg": 3100.0,
-    "chg_pct": 1.94
+    "price": 162500.0,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "kr_celltrion": {
-    "price": 221000.0,
-    "prev": 215500.0,
-    "chg": 5500.0,
-    "chg_pct": 2.55
+    "price": 220500.0,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "kr_krafton": {
-    "price": 210500.0,
-    "prev": 210000.0,
-    "chg": 500.0,
-    "chg_pct": 0.24
+    "price": 206500.0,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "kr_lignexone": {
-    "price": 103800.0,
-    "prev": 98900.0,
-    "chg": 4900.0,
-    "chg_pct": 4.95
+    "price": 105600.0,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "kr_posco": {
-    "price": 255000.0,
-    "prev": 246500.0,
-    "chg": 8500.0,
-    "chg_pct": 3.45
+    "price": 260000.0,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "us_nvda": {
     "price": NaN,
@@ -239,91 +239,91 @@
     "chg_pct": NaN
   },
   "jp_softbank": {
-    "price": 2955.5,
-    "prev": 2894.0,
-    "chg": 61.5,
-    "chg_pct": 2.13
+    "price": 3023.0,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "jp_toyota": {
-    "price": 3406.0,
-    "prev": 3377.0,
-    "chg": 29.0,
-    "chg_pct": 0.86
+    "price": 3459.0,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "jp_sony": {
-    "price": 4419.0,
-    "prev": 4448.0,
-    "chg": -29.0,
-    "chg_pct": -0.65
+    "price": 4496.0,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "jp_keyence": {
-    "price": 14780.0,
-    "prev": 14310.0,
-    "chg": 470.0,
-    "chg_pct": 3.28
+    "price": 15075.0,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "jp_mufg": {
-    "price": 3193.0,
-    "prev": 3118.0,
-    "chg": 75.0,
-    "chg_pct": 2.41
+    "price": 3241.0,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "jp_daikin": {
-    "price": 23750.0,
-    "prev": 23860.0,
-    "chg": -110.0,
-    "chg_pct": -0.46
+    "price": 23405.0,
+    "prev": NaN,
+    "chg": NaN,
+    "chg_pct": NaN
   },
   "btc": {
-    "price": 61400.9297,
+    "price": 60264.4492,
     "prev": NaN,
     "chg": NaN,
     "chg_pct": NaN
   },
   "eth": {
-    "price": 1729.9301,
+    "price": 1667.04,
     "prev": NaN,
     "chg": NaN,
     "chg_pct": NaN
   },
   "bnb": {
-    "price": 562.85,
+    "price": NaN,
     "prev": NaN,
     "chg": NaN,
     "chg_pct": NaN
   },
   "xrp": {
-    "price": 0.9589,
+    "price": 0.9427,
     "prev": NaN,
     "chg": NaN,
     "chg_pct": NaN
   },
   "sol": {
-    "price": 72.66,
+    "price": 71.74,
     "prev": NaN,
     "chg": NaN,
     "chg_pct": NaN
   },
   "ada": {
-    "price": 0.1512,
+    "price": 0.1444,
     "prev": NaN,
     "chg": NaN,
     "chg_pct": NaN
   },
   "avax": {
-    "price": 6.735,
+    "price": 6.425,
     "prev": NaN,
     "chg": NaN,
     "chg_pct": NaN
   },
   "doge": {
-    "price": 0.0577,
+    "price": 0.0576,
     "prev": NaN,
     "chg": NaN,
     "chg_pct": NaN
   },
   "dot": {
-    "price": 0.6854,
+    "price": 0.6321,
     "prev": NaN,
     "chg": NaN,
     "chg_pct": NaN
@@ -335,49 +335,49 @@
     "chg_pct": NaN
   },
   "cg_btc": {
-    "price": 61415,
-    "chg_pct": 0.7765736167316177,
-    "mcap": 1235534969114.1638
+    "price": 60303,
+    "chg_pct": 1.7987582653487197,
+    "mcap": 1213161179476.8247
   },
   "cg_eth": {
-    "price": 1729.99,
-    "chg_pct": 1.697769293298239,
-    "mcap": 211502460556.53018
+    "price": 1668.36,
+    "chg_pct": 1.6111225193820244,
+    "mcap": 203989918734.66934
   },
   "cg_bnb": {
-    "price": 562.95,
-    "chg_pct": 0.6544401555235438,
-    "mcap": 74033427997.55348
+    "price": 557.82,
+    "chg_pct": 1.3726957906572772,
+    "mcap": 73359665521.18344
   },
   "cg_xrp": {
-    "price": 0.958823,
-    "chg_pct": -0.015011883865290601,
-    "mcap": 60901163320.39805
+    "price": 0.941974,
+    "chg_pct": 0.6601663014467323,
+    "mcap": 59833332822.86242
   },
   "cg_sol": {
-    "price": 72.67,
-    "chg_pct": 2.1233685583601876,
-    "mcap": 43038970452.60113
+    "price": 71.8,
+    "chg_pct": 2.1393316219260474,
+    "mcap": 42561471090.71413
   },
   "cg_ada": {
-    "price": 0.151306,
-    "chg_pct": 1.6641589655116016,
-    "mcap": 5686844723.127547
+    "price": 0.144499,
+    "chg_pct": 0.2892671074307683,
+    "mcap": 5433264195.980372
   },
   "cg_doge": {
-    "price": 0.057655,
-    "chg_pct": 1.4373203294885646,
-    "mcap": 9046750404.25423
+    "price": 0.05763,
+    "chg_pct": 2.5410796681201915,
+    "mcap": 9044331532.616106
   },
   "cg_avax": {
-    "price": 6.74,
-    "chg_pct": 0.7070541024371809,
-    "mcap": 3009216144.8421087
+    "price": 6.43,
+    "chg_pct": 0.19590758803062708,
+    "mcap": 2874200387.233095
   },
   "cg_dot": {
-    "price": 0.685947,
-    "chg_pct": 2.2219309262927416,
-    "mcap": 1175709317.998596
+    "price": 0.63316,
+    "chg_pct": -0.6107349350495407,
+    "mcap": 1085906727.1010008
   },
   "cg_matic": {
     "price": 0.126156,
@@ -385,37 +385,37 @@
     "mcap": 0
   },
   "cg_sui": {
-    "price": 0.681327,
-    "chg_pct": 1.2364394838249309,
-    "mcap": 2820042620.839653
+    "price": 0.656784,
+    "chg_pct": 1.1268159396420154,
+    "mcap": 2718311946.535946
   },
   "cg_tao": {
-    "price": 186.71,
-    "chg_pct": 1.4292530649731277,
-    "mcap": 2190662128.0247097
+    "price": 185.78,
+    "chg_pct": 2.9267077252074984,
+    "mcap": 2179643612.620818
   },
   "cg_arb": {
-    "price": 0.116627,
-    "chg_pct": 1.9093818486702325,
-    "mcap": 815764409.4037291
+    "price": 0.110103,
+    "chg_pct": -0.8301469802258642,
+    "mcap": 770924653.0559578
   },
   "cg_uni": {
-    "price": 4.84,
-    "chg_pct": 1.6003223859176285,
-    "mcap": 2940841455.2853346
+    "price": 4.68,
+    "chg_pct": 0.3687937435679323,
+    "mcap": 2842660707.36075
   },
   "cg_aave": {
-    "price": 96.32,
-    "chg_pct": 0.7270214540648837,
-    "mcap": 1487315298.6527839
+    "price": 92.8,
+    "chg_pct": 1.3582107920430064,
+    "mcap": 1433201213.2263277
   },
   "cg_global": {
-    "total_mcap_usd": 2125275851171.9902,
-    "total_mcap_chg": -1.622324145655578,
-    "btc_dominance": 57.951629101537975
+    "total_mcap_usd": 2062980574574.9312,
+    "total_mcap_chg": -2.7034186086576857,
+    "btc_dominance": 58.691527287117985
   },
   "fg_today": {
-    "score": 12,
+    "score": 19,
     "label_ko": "극도 공포",
     "label_en": "Extreme Fear"
   },
@@ -425,7 +425,7 @@
     "label_en": "Extreme Fear"
   },
   "fg_last_week": {
-    "score": 12,
+    "score": 11,
     "label_ko": "극도 공포",
     "label_en": "Extreme Fear"
   },
